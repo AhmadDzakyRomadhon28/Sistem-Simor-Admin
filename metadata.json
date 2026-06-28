@@ -1,0 +1,6 @@
+{
+  "name": "SIMOR - Admin Logistik",
+  "description": "Sistem Monitoring dan Optimasi Rute Logistik modern untuk optimalisasi efisiensi armada, pemantauan real-time, dan pengiriman barang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
